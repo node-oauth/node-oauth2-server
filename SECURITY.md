@@ -8,14 +8,12 @@ Because this project is a security-sensitive OAuth 2.0 authorization server libr
 
 Security fixes are developed against the latest `5.x` release. To stay protected, keep your dependency up to date with the most recent published version.
 
-| Version | Supported                                        |
-|---------|--------------------------------------------------|
-| 5.x.x   | :white_check_mark:                               |
-| 4.x.x   | :white_check_mark: but only high-severity issues |
-| 3.x.x   | :x:                                              |
-| < 3     | :x:                                              |
+| Version | Supported          |
+|---------|--------------------|
+| 5.x.x   | :white_check_mark: |
+| < 5     | :x:                |
 
-The `5.x` line is actively maintained and receives all security fixes. The `4.x` line is a legacy line that receives backports for high-severity issues only. Versions `3.x` and older are unsupported and will not receive security updates.
+The `5.x` line is actively maintained and receives all security fixes. Versions `4.x` and older are unsupported and will not receive security updates, including backports. If you use `4.x`, upgrade to the latest `5.x` release. The [migration guide](docs/guide/migrating-to-v5.md) lists the changes.
 
 ## Reporting a Vulnerability
 
